@@ -1,6 +1,6 @@
 module github.com/vikin91/wurdle
 
-go 1.19
+go 1.25.0
 
 require (
 	github.com/charmbracelet/bubbles v0.14.0
@@ -24,5 +24,5 @@ require (
 	github.com/rivo/uniseg v0.4.3 // indirect
 	golang.org/x/sys v0.2.0 // indirect
 	golang.org/x/term v0.2.0 // indirect
-	golang.org/x/text v0.4.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
